@@ -1,0 +1,155 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #202124;
+}
+
+/* Home de Busca */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+}
+
+.logo { width: 272px; margin-bottom: 30px; }
+
+.search-box {
+    width: 100%;
+    max-width: 584px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#search-input {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    outline: none;
+    transition: box-shadow 0.2s;
+}
+
+#search-input:hover, #search-input:focus {
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+}
+
+.buttons { margin-top: 20px; }
+
+button {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    padding: 10px 16px;
+    margin: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover { border: 1px solid #dadce0; }
+
+/* Página de Resultados */
+.results-nav {
+    display: flex;
+    align-items: center;
+    padding: 20px 30px;
+    border-bottom: 1px solid #ebebeb;
+}
+
+.logo-small { width: 92px; margin-right: 30px; }
+
+.search-box-small input {
+    width: 500px;
+    padding: 10px 15px;
+    border-radius: 24px;
+    border: 1px solid #dfe1e5;
+    box-shadow: 0 1px 6px rgba(32,33,36,0.1);
+}
+
+.content { padding: 20px 150px; }
+
+.stats { color: #70757a; font-size: 14px; }
+
+.result { margin-bottom: 30px; max-width: 650px; }
+
+.result a { text-decoration: none; }
+
+.result h3 {
+    color: #1a0dab;
+    font-size: 20px;
+    margin-bottom: 3px;
+    font-weight: normal;
+}
+
+.result h3:hover { text-decoration: underline; }
+
+.result cite { color: #202124; font-style: normal; font-size: 14px; }
+
+.ad-label {
+    font-weight: bold;
+    font-size: 14px;
+    margin-right: 5px;
+}
+
+.separator { border: 0; border-top: 1px solid #ebebeb; margin: 20px 0; }
+
+/* Seção "As pessoas também perguntam" */
+.related-queries {
+    border: 1px solid #dfe1e5;
+    border-radius: 8px;
+    max-width: 650px;
+    margin: 20px 0 40px 0;
+}
+
+.related-title {
+    font-size: 16px;
+    font-weight: normal;
+    padding: 12px 16px;
+    margin: 0;
+    border-bottom: 1px solid #dfe1e5;
+}
+
+.query-item {
+    padding: 12px 16px;
+    border-bottom: 1px solid #dfe1e5;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.query-item:last-child { border-bottom: none; }
+.query-item:hover { background-color: #f8f9fa; }
+
+/* Paginação */
+.pagination-container {
+    margin: 50px 0 100px 0;
+    display: flex;
+    justify-content: center;
+    max-width: 650px;
+}
+
+.nav-table { border-collapse: collapse; text-align: center; }
+
+.nav-table td { padding: 0 2px; font-size: 20px; font-weight: bold; }
+
+.nav-numbers td {
+    font-size: 13px;
+    font-weight: normal;
+    color: #1a0dab;
+    cursor: pointer;
+    padding-top: 5px;
+}
+
+.nav-numbers td:hover { text-decoration: underline; }
+.nav-numbers td.active { color: #202124; cursor: default; }
+.nav-numbers td.active:hover { text-decoration: none; }
+
+.next { color: #1a0dab; padding-left: 10px !important; }
+
+/* Cores do Logo na Paginação */
+.g-blue, .e-blue { color: #4285F4; }
+.o-red { color: #EA4335; }
+.o-yellow { color: #FBBC05; }
+.l-green { color: #34A853; }

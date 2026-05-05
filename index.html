@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google - Pesquisa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="search-page" class="container">
+        <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" alt="Google Logo" class="logo">
+        <div class="search-box">
+            <input type="text" id="search-input" autofocus>
+            <div class="buttons">
+                <button onclick="performSearch()">Pesquisa Google</button>
+                <button onclick="performSearch()">Estou com Sorte</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="results-page" class="results-container" style="display: none;">
+        <nav class="results-nav">
+            <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_92x30dp.png" alt="Google Logo" class="logo-small">
+            <div class="search-box-small">
+                <input type="text" id="search-input-mini" value="Por que o time rende mais em casa?">
+            </div>
+        </nav>
+
+        <main class="content">
+            <p class="stats">Cerca de 12.000.000 resultados (0,42 segundos)</p>
+
+            <section class="ads">
+                <div class="result">
+                    <span class="ad-label">Patrocinado</span>
+                    <a href="#"><h3>Workshop: A Arte da Presença Silenciosa no Google Chat</h3></a>
+                    <cite>www.gestao-humanizada.com.br/confianca-remota</cite>
+                    <p>Aprenda que o status 'Ausente' pode significar 'Estou produzindo o relatório que você pediu ontem'. Descubra como trocar o 'Oi, tá aí?' por metas claras e veja a mágica da produtividade acontecer sem pressão.</p>
+                </div>
+
+                <div class="result">
+                    <span class="ad-label">Patrocinado</span>
+                    <a href="#"><h3>Monitor de 34" Curvo: O fim das abas infinitas</h3></a>
+                    <cite>www.produtividade-real.com/equipamento</cite>
+                    <p>Seu colaborador não precisa de "fruta na copa", ele precisa de espaço em tela e silêncio. No Home Office, ninguém interrompe para falar do jogo de ontem.</p>
+                </div>
+
+                <div class="result">
+                    <span class="ad-label">Patrocinado</span>
+                    <a href="#"><h3>Café Sem Julgamentos - Assinatura Mensal</h3></a>
+                    <cite>www.cafe-em-casa.com.br</cite>
+                    <p>Tome 10 xícaras de café sem que o RH olhe torto para você. Aumente o rendimento da equipe deixando-os perto de suas próprias cafeteiras.</p>
+                </div>
+            </section>
+
+            <hr class="separator">
+
+            <section class="organic">
+                <div class="result">
+                    <a href="#"><h3>Estudo revela: O trajeto de 2 metros (Cama-Mesa) reduz estresse em 99%</h3></a>
+                    <cite>https://www.ciencia-do-conforto.org/estudos</cite>
+                    <p>Pesquisadores comprovam que não pegar o metrô das 18h aumenta a expectativa de vida e a vontade de não pedir demissão na segunda-feira.</p>
+                </div>
+
+                <div class="result">
+                    <a href="#"><h3>O mistério da calça jeans: Por que trabalhar de pijama duplica o foco?</h3></a>
+                    <cite>https://www.blog-do-dev.com/dicas-remotas</cite>
+                    <p>Estatísticas mostram que a pressão arterial cai drasticamente quando não há um chefe respirando no seu pescoço. Deixe seu time criar em paz.</p>
+                </div>
+
+                <div class="result">
+                    <a href="#"><h3>Calculadora de ROI: Economia em ar-condicionado e café ruim</h3></a>
+                    <cite>https://www.financas-agrestes.com/calculadora</cite>
+                    <p>Descubra quanto a empresa economiza em infraestrutura quando o colaborador usa a própria internet e luz para entregar o triplo do esperado.</p>
+                </div>
+            </section>
+            <section class="related-queries">
+    <h3 class="related-title">As pessoas também perguntam</h3>
+    <div class="query-item">Como explicar que rendo mais sem o barulho da obra do vizinho da firma?</div>
+    <div class="query-item">Burnout por excesso de reuniões que poderiam ser um e-mail</div>
+    <div class="query-item">Onde comprar camisas sociais que não precisam passar para usar no Zoom</div>
+    <div class="query-item">Sintomas de abstinência de trânsito de 2 horas</div>
+</section>
+
+<footer class="pagination-container">
+    <table class="nav-table">
+        <tr>
+            <td><span class="g-blue">G</span></td>
+            <td><span class="o-red">o</span></td>
+            <td><span class="o-yellow">o</span></td>
+            <td><span class="o-yellow">o</span></td>
+            <td><span class="o-yellow">o</span></td>
+            <td><span class="o-yellow">o</span></td>
+            <td><span class="o-yellow">o</span></td>
+            <td><span class="o-yellow">o</span></td>
+            <td><span class="o-yellow">o</span></td>
+            <td><span class="o-yellow">o</span></td>
+            <td><span class="o-red">g</span></td>
+            <td><span class="l-green">l</span></td>
+            <td><span class="e-blue">e</span></td>
+        </tr>
+        <tr class="nav-numbers">
+            <td></td>
+            <td class="active">1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+            <td>5</td>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+            <td>9</td>
+            <td>10</td>
+            <td colspan="2" class="next">Próxima</td>
+        </tr>
+    </table>
+</footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
